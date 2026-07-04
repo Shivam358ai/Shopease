@@ -1,0 +1,124 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "title": "Apple iPhone 15",
+            "description": "128GB Storage | Super Retina XDR Display",
+            "price": 69999
+        },
+        {
+            "id": 2,
+            "title": "Samsung Galaxy S24",
+            "description": "8GB RAM | 256GB Storage | AI Camera",
+            "price": 64999
+        },
+        {
+            "id": 3,
+            "title": "HP Pavilion Laptop",
+            "description": "Intel Core i5 | 16GB RAM | 512GB SSD",
+            "price": 58999
+        },
+        {
+            "id": 4,
+            "title": "Dell Inspiron",
+            "description": "15.6 Inch FHD | Intel i7 | Windows 11",
+            "price": 67999
+        },
+        {
+            "id": 5,
+            "title": "Boat Rockerz 550",
+            "description": "Wireless Bluetooth Headphones",
+            "price": 2499
+        },
+        {
+            "id": 6,
+            "title": "Sony WH-CH520",
+            "description": "Noise Isolation | Bluetooth Headphones",
+            "price": 4499
+        },
+        {
+            "id": 7,
+            "title": "Apple Watch Series 9",
+            "description": "GPS | Fitness Tracking",
+            "price": 38999
+        },
+        {
+            "id": 8,
+            "title": "Fire-Boltt Smart Watch",
+            "description": "1.9 Inch HD Display | Bluetooth Calling",
+            "price": 2999
+        },
+        {
+            "id": 9,
+            "title": "Nike Running Shoes",
+            "description": "Comfortable Sports Shoes",
+            "price": 4999
+        },
+        {
+            "id": 10,
+            "title": "Adidas Sneakers",
+            "description": "Stylish Casual Shoes",
+            "price": 4299
+        },
+        {
+            "id": 11,
+            "title": "Canon EOS 1500D",
+            "description": "24.1 MP DSLR Camera",
+            "price": 42999
+        },
+        {
+            "id": 12,
+            "title": "Logitech Wireless Mouse",
+            "description": "2.4GHz USB Wireless Mouse",
+            "price": 999
+        },
+        {
+            "id": 13,
+            "title": "Mechanical Keyboard",
+            "description": "RGB Backlit Gaming Keyboard",
+            "price": 3499
+        },
+        {
+            "id": 14,
+            "title": "JBL Bluetooth Speaker",
+            "description": "Portable Waterproof Speaker",
+            "price": 3999
+        },
+        {
+            "id": 15,
+            "title": "Samsung Smart TV",
+            "description": "43 Inch 4K Ultra HD Smart TV",
+            "price": 36999
+        },
+        {
+            "id": 16,
+            "title": "Realme Pad X",
+            "description": "11 Inch Display | Snapdragon Processor",
+            "price": 21999
+        },
+        {
+            "id": 17,
+            "title": "OnePlus Nord Buds 3",
+            "description": "True Wireless Earbuds",
+            "price": 2999
+        },
+        {
+            "id": 18,
+            "title": "Mi Power Bank",
+            "description": "20000mAh Fast Charging",
+            "price": 1899
+        },
+        {
+            "id": 19,
+            "title": "Gaming Chair",
+            "description": "Ergonomic High Back Office Chair",
+            "price": 8999
+        },
+        {
+            "id": 20,
+            "title": "Apple MacBook Air M3",
+            "description": "13 Inch | 16GB RAM | 512GB SSD",
+            "price": 124999
+        }
+    ]
+}
